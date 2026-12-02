@@ -1,0 +1,25 @@
+Original collection:
+  SNDlib 1.0 - Survivable Network Design Library
+  https://sndlib.put.poznan.pl/
+
+SNDlib citation:
+  S. Orlowski, R. Wessaely, M. Pioro, and A. Tomaszewski,
+  "SNDlib 1.0--Survivable Network Design Library," Networks,
+  vol. 55, no. 3, pp. 276-286, 2010.
+  https://doi.org/10.1002/net.20371
+
+Frozen JSON source used here:
+  TopoHub version 1.5.1 (released 2025-09-30)
+  https://pypi.org/project/topohub/1.5.1/
+  Wheel SHA-256:
+  331dd0dab419ede67d5a680b724795d2320fb7f45bd8f2cf2281f155a117cdbb
+
+TopoHub citation:
+  P. Jurkiewicz, "TopoHub: A repository of reference Gabriel graph and
+  real-world topologies for networking research," SoftwareX, vol. 24,
+  101540, 2023. https://doi.org/10.1016/j.softx.2023.101540
+
+Conversion date: 2026-11-10
+Conversion: undirected topology only; parallel attributes, capacities, costs,
+lengths, and demands are not part of the derived enumeration instances.
+

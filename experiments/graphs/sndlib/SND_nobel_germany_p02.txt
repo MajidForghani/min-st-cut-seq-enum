@@ -1,0 +1,35 @@
+# SNDlib topology: nobel-germany
+# terminal rule: low-low-far
+# original source: 7 (Ulm)
+# original sink: 12 (Essen)
+# n 17
+# m 26
+# source 0
+# sink 16
+17 26
+0 7
+0 9
+1 2
+1 3
+1 5
+1 6
+1 12
+1 15
+2 8
+2 11
+2 14
+2 15
+3 5
+3 6
+4 5
+4 12
+6 15
+7 8
+8 9
+8 15
+9 10
+10 11
+12 14
+12 16
+13 14
+13 16

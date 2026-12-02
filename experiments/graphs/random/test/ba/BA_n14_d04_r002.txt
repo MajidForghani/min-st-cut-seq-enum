@@ -1,0 +1,31 @@
+# Barabasi-Albert random graph instance
+# n 14
+# m 24
+# source 0
+# sink 13
+# attempts 1
+14 24
+2 8
+8 13
+7 13
+5 13
+7 10
+1 12
+2 7
+0 1
+0 2
+3 7
+2 6
+4 7
+7 9
+1 8
+5 9
+8 9
+6 9
+2 11
+3 8
+9 10
+8 12
+2 4
+9 11
+1 11

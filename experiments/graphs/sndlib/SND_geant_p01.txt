@@ -1,0 +1,45 @@
+# SNDlib topology: geant
+# terminal rule: diameter
+# original source: 1 (be1.be)
+# original sink: 8 (hr1.hr)
+# n 22
+# m 36
+# source 0
+# sink 21
+22 36
+0 6
+0 12
+0 13
+1 2
+1 4
+1 8
+1 14
+1 18
+2 6
+2 11
+3 4
+3 15
+3 19
+4 6
+4 7
+4 9
+4 11
+4 13
+4 17
+5 6
+5 11
+5 16
+6 12
+6 20
+7 11
+8 19
+8 21
+9 20
+10 11
+10 13
+13 20
+14 20
+15 17
+16 20
+17 20
+18 21
