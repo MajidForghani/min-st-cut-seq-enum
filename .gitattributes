@@ -1,2 +1,4 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Preserve the bytes of the archived inputs and run logs.
+experiments/graphs/**/*.txt -text
+experiments/graphs/**/*.csv -text
+results/**/*.csv -text
