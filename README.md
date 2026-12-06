@@ -1,8 +1,8 @@
 # Sequential minimal s–t cut enumeration
 
 Code and data for *Articulation-Based and Hybrid Algorithms for Enumerating
-Minimal s–t Cuts in Undirected Networks*, by Majid Forghani-elahabad and
-Mohammad K. Fallah. The benchmarks compare the 2020 method, the
+Minimal s–t Cuts in Undirected Networks*, by Majid Forghani-elahabad,
+Mohammad K. Fallah, and Min Xie. The benchmarks compare the 2020 method, the
 articulation-based algorithm (ABA), and Hybrid with threshold 2 (Hybrid-2).
 
 ## Build and check
